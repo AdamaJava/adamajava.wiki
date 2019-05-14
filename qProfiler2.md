@@ -28,9 +28,8 @@ Option                  Description
 NOTE:
 * The BWA mapped bam files may need to be run with the optional parameter -validation SILENT otherwise Picard will throw an exception.
 * If no output file is specified (a supplied file with a .xml extension is considered an output file), then the process will write to a default file (currently qprofiler.xml).
-* We suggest more consumer threads then producer, the recommended ratio is 6:1. However, it is up to your machine system. 
-
-Below run script example shows: by default only one thread to read the input file but 12 threads are specified to process these inputted reads. 
+* It no consumer or producer thread is specified, it will run in single-threaded mode.
+* For the multi-threads run, we suggest more consumer threads than producer, the recommended ratio is 6:1. However, it is up to your machine system. for example, only one thread to read the input file but 12 threads are specified to process reads. 
 ~~~~~~~~
 java -jar $mydir/qprofiler2-all-2.0.jar  --log $mydir/${bam}.qp.log --loglevel DEBUG --output $mydir/${bam}.qp.xml --input $mydir/$bam -ntC 12 
 ~~~~~~~~        
