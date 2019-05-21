@@ -33,7 +33,7 @@ NOTE:
 ~~~~~~~~
 java -jar $mydir/qprofiler2-all-2.0.jar  --log $mydir/${bam}.qp.log --loglevel DEBUG --output $mydir/${bam}.qp.xml --input $mydir/$bam -ntC 12 
 ~~~~~~~~     
-* please specify the index file if requires multi-producer threads.eg. 
+* please specify the index file if requires multi-producer threads. eg. 
 ~~~~~~~~
 java -jar $mydir/qprofiler2-all-2.0.jar  --log $mydir/${bam}.qp.log --loglevel DEBUG --output $mydir/${bam}.qp.xml --input $mydir/$bam --index $mydir/${bam}.bai -ntC 12 -ntP 2
 ~~~~~~~~ 
