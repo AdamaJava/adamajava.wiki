@@ -8,7 +8,7 @@ qprofiler2 is a standalone Java application that produces summary metrics for co
 ~~~~~~~~
 java -jar qprofiler2-all-2.0.jar -h
 
-usage: qprofiler [options...] --input inputfile --output outputfile --log logfile --loglevel INFO   [-ntP 4 -ntC 16] 
+usage: qprofiler2 [options...] --input inputfile --output outputfile 
 
 Option                  Description                           
 -------------------------------------------------                          
@@ -41,7 +41,8 @@ java -jar qprofiler2-all-2.0.jar  \
     --ntConsumer 12 
 ~~~~~~~~
 
-* please specify the index file if requires multi-producer threads. eg. 
+Please specify the BAM index file if multiple producer threads are going to be used, e.g.:
+
 ~~~~~~~~
 java -jar qprofiler2-all-2.0.jar \
     --input  $somedir/$bam \
@@ -54,5 +55,3 @@ java -jar qprofiler2-all-2.0.jar \
 ## **Options**
 
 **--format**
-
-## **Usage**
