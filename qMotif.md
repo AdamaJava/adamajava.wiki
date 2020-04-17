@@ -1,3 +1,15 @@
+ * [Introduction](#introduction)
+ * [Requirements](#requirements)
+ * [Building qmotif](#building-qmotif)
+ * [Running qmotif](#running-qmotif)
+ * [Options](#options)
+ * [Config (ini) file](#config--ini--file)
+ * [How it works](#how-it-works)
+ * [Output](#output)
+   + [Xml output](#xml-output)
+   + [BAM output](#bam-output)
+ * [Quantifying telomeres using qmotif](#quantifying-telomeres-using-qmotif)
+
 # Introduction
 
 `qmotif` runs against a BAM file searching for user-specified motifs. It produces a detailed XML output file outlining the types and counts of matching motifs found and directs all matching reads to an output BAM file to allow for more detailed analysis. In regular mode it tests every read in the input BAM but it also has a mode where it only looks in selected genomic regions. In cases where the search space can be constrained, this "fast" mode can cut run-times for whole genome files from hours to seconds.
