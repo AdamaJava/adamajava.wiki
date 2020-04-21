@@ -60,6 +60,4 @@ java -jar qprofiler2-all-2.0.jar \
     --ntConsumer 12 --ntProducer 2
 ~~~~~~~~ 
 
-## **Options**
-
-**--format**
+ 
