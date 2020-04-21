@@ -1,10 +1,18 @@
-qprofiler2 is a standalone Java application that produces summary metrics for common file types used in next-generation sequencing. It can process BAM, FASTQ, VCF files and the output in all cases is an XML file containing basic summary statistics. It is a newer version of qprofiler but with many more features including the VCF mode and a vastly expanded BAM mode.
+ * [Introduction](#introduction)
+ * [Requirements](#requirements)
+ * [Building qprofiler2](#building-qprofiler2)
+ * [Usage](#usage-options)
+ * [How it works](#how-it-works)
+ * [Output](#output)
+
+# Introduction
+`qprofiler2` is a standalone Java application that produces summary metrics for common file types used in next-generation sequencing. It can process BAM, FASTQ, VCF files and the output in all cases is an XML file containing basic summary statistics. It is a newer version of qprofiler but with many more features including the VCF mode and a vastly expanded BAM mode.
  
-## **System Requirements**
+# requirements
 * Java 1.8 
 * Multi-core machine (ideally) and 10GB of RAM
 
-## **Usage**
+# usage & options
 ~~~~~~~~
 java -jar qprofiler2-all-2.0.jar -h
 
