@@ -65,13 +65,13 @@ java -jar qprofiler2.jar -ntC 12 -ntP 2 --index  $somedir/${bam}.bai --input  $s
 
  # Output
  ## Xml Validation 
+qprofiler2 provide a schema file which help you to validate the xml output. This xsd file is published on github repository:  [[ https://github.com/AdamaJava/adamajava/blob/master/qprofiler2/src/org/qcmg/qprofiler2/qprofiler2.xsd | qprofiler2.xsd file ]]
 ~~~~~~~~ 
 xmllint --noout --schema ~/PATH/Schema.xsd file.xml  
 or
 java -jar xsd11-validator.jar -sf my.xsd -if my.xml   
 ~~~~~~~~ 
 Xmllint does not validate xsd 1.1. But you can try https://www.dropbox.com/s/939jv39ihnluem0/xsd11-validator.jar
-Our xsd file is published on github repository:  [[ https://github.com/AdamaJava/adamajava/blob/master/qprofiler2/src/org/qcmg/qprofiler2/qprofiler2.xsd | qprofiler2.xsd file ]]
 
 ## BAM Mode
 Below is a screan shot of output XML file in a BAM mode
