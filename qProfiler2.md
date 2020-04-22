@@ -12,7 +12,7 @@
 * Java 1.8 
 * Multi-core machine (ideally) and 10GB of RAM
 
-# building-qprofiler2
+# building qprofiler2
   ```
   #first clone the adamajava repository using "git clone"
   git clone https://github.com/AdamaJava/adamajava
