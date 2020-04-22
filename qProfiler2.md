@@ -76,7 +76,7 @@ Our xsd file is published on github repository:  [[ https://github.com/AdamaJava
 ## BAM Mode
 Below is a screan shot of output XML file in a BAM mode
 ~~~~~~~~ 
-<qProfiler finishTime="2019-05-22 16:31:47" operatingSystem="Linux" startTime="2019-05-22 12:16:12" user="christiX" validationSchema="qprofiler_2_0.xsd" version="2.0 (b3a23f83)">
+<qProfiler finishTime="2019-05-22 16:31:47" operatingSystem="Linux" startTime="2019-05-22 12:16:12" user="me" validationSchema="qprofiler_2_0.xsd" version="2.0 (b3a23f83)">
  <bamReport file="/myDir/tumour.normal.2rg.bam" finishTime="2019-05-22 16:31:41"  md5sum="D98A32C19DF282228E7BC61DC8543FEC" startTime="2019-05-22 12:16:13" uuid="babbb684-38bd-43d5-ba24-281b38d5e662">
    <bamHeader>
      <headerRecords TAG="HD" description="The header line">...</headerRecords>
