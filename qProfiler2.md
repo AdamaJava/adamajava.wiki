@@ -12,6 +12,20 @@
 * Java 1.8 
 * Multi-core machine (ideally) and 10GB of RAM
 
+# building-qprofiler2
+  ```
+  #first clone the adamajava repository using "git clone"
+  git clone https://github.com/AdamaJava/adamajava
+
+  #Then move into the adamajava folder
+  cd adamajava
+
+  #Run gradle to build qmotif and its dependent jar files
+  ./gradlew :qprofiler2:build
+  ```
+  This creates the qprofiler2 jar file along with dependent jars in the `qprofiler2/build/flat` folder
+
+
 # usage & options
 ~~~~~~~~
 java -jar qprofiler2-all-2.0.jar -h
