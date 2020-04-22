@@ -27,6 +27,7 @@
 
 
 # Running qprofiler2
+~~~~~~~~
 java -jar qprofiler2.jar -h
 usage: qprofiler2 [option...] --log logfile --loglevel INFO --output outputfile --input inputfile1 --input inputfile2 ... [-ntP 4 -ntC 16] 
 
