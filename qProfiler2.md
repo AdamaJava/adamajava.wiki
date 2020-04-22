@@ -28,9 +28,8 @@
 
 # usage & options
 ~~~~~~~~
-java -jar qprofiler2-all-2.0.jar -h
-
-usage: qprofiler2 [options...] --input inputfile --output outputfile 
+java -jar qprofiler2.jar -h
+usage: qprofiler2 [option...] --log logfile --loglevel INFO --output outputfile --input inputfile1 --input inputfile2 ... [-ntP 4 -ntC 16] 
 
 Option                  Description                           
 -------------------------------------------------                          
@@ -56,7 +55,7 @@ NOTE:
 * When running multi-threaded, we suggest more consumer than producer threads with a recommended ratio of 6:1. However, it is up to your machine system. for example, only one thread to read the input file but 12 threads are specified to process reads. 
 
 ~~~~~~~~
-java -jar qprofiler2-all-2.0.jar  \
+java -jar qprofiler2.jar  \
     --input  $somedir/$bam \
     --output $somedir/${bam}.qp2.xml \
     --log    $somedir/${bam}.qp2.log \
@@ -66,7 +65,7 @@ java -jar qprofiler2-all-2.0.jar  \
 Please specify the BAM index file if multiple producer threads are going to be used, e.g.:
 
 ~~~~~~~~
-java -jar qprofiler2-all-2.0.jar \
+java -jar qprofiler2.jar \
     --input  $somedir/$bam \
     --index  $somedir/${bam}.bai \
     --output $somedir/${bam}.qp2.xml \
