@@ -2,7 +2,6 @@
  * [Requirements](#requirements)
  * [Building qprofiler2](#building-qprofiler2)
  * [Running qprofiler2](#running-qprofiler2)
- * [How it works](#how-it-works)
  * [Output](#output)
 
 # Introduction
