@@ -55,22 +55,13 @@ NOTE:
 * When running multi-threaded, we suggest more consumer than producer threads with a recommended ratio of 6:1. However, it is up to your machine system. for example, only one thread to read the input file but 12 threads are specified to process reads. 
 
 ~~~~~~~~
-java -jar qprofiler2.jar  \
-    --input  $somedir/$bam \
-    --output $somedir/${bam}.qp2.xml \
-    --log    $somedir/${bam}.qp2.log \
-    --ntConsumer 12 
+java -jar qprofiler2.jar --nt 12 --input  $somedir/$bam --output $somedir/${bam}.qp2.xml --log $somedir/${bam}.qp2.log
 ~~~~~~~~
 
 Please specify the BAM index file if multiple producer threads are going to be used, e.g.:
 
 ~~~~~~~~
-java -jar qprofiler2.jar \
-    --input  $somedir/$bam \
-    --index  $somedir/${bam}.bai \
-    --output $somedir/${bam}.qp2.xml \
-    --log    $somedir/${bam}.qp2.log \
-    --ntConsumer 12 --ntProducer 2
+java -jar qprofiler2.jar --nt 12 --np 2 --index  $somedir/${bam}.bai --input  $somedir/$bam --output $somedir/${bam}.qp2.xml --log $somedir/${bam}.qp2.log  
 ~~~~~~~~ 
 
  
