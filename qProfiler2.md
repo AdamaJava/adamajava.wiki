@@ -1,18 +1,18 @@
  * [Introduction](#introduction)
  * [Requirements](#requirements)
  * [Building qprofiler2](#building-qprofiler2)
- * [Usage](#usage-options)
+ * [Running qprofiler2](#running-qprofiler2)
  * [How it works](#how-it-works)
  * [Output](#output)
 
 # Introduction
 `qprofiler2` is a standalone Java application that produces summary metrics for common file types used in next-generation sequencing. It can process BAM, FASTQ, VCF files and the output in all cases is an XML file containing basic summary statistics. It is a newer version of qprofiler but with many more features including the VCF mode and a vastly expanded BAM mode.
  
-# requirements
+# Requirements
 * Java 1.8 
 * Multi-core machine (ideally) and 10GB of RAM
 
-# building qprofiler2
+# Building qprofiler2
   ```
   #first clone the adamajava repository using "git clone"
   git clone https://github.com/AdamaJava/adamajava
@@ -26,8 +26,7 @@
   This creates the qprofiler2 jar file along with dependent jars in the `qprofiler2/build/flat` folder
 
 
-# usage & options
-~~~~~~~~
+# Running qprofiler2
 java -jar qprofiler2.jar -h
 usage: qprofiler2 [option...] --log logfile --loglevel INFO --output outputfile --input inputfile1 --input inputfile2 ... [-ntP 4 -ntC 16] 
 
