@@ -64,4 +64,46 @@ Please specify the BAM index file if multiple producer threads are going to be u
 java -jar qprofiler2.jar -ntC 12 -ntP 2 --index  $somedir/${bam}.bai --input  $somedir/$bam --output $somedir/${bam}.qp2.xml --log $somedir/${bam}.qp2.log  
 ~~~~~~~~ 
 
- 
+ # Output
+ ## Xml Validation 
+~~~~~~~~ 
+xmllint --noout --schema ~/PATH/Schema.xsd file.xml  
+or
+java -jar xsd11-validator.jar -sf my.xsd -if my.xml   
+~~~~~~~~ 
+Xmllint does not validate xsd 1.1. But you can try https://www.dropbox.com/s/939jv39ihnluem0/xsd11-validator.jar
+Our xsd file is published on github repository:  [[ https://github.com/AdamaJava/adamajava/blob/master/qprofiler2/src/org/qcmg/qprofiler2/qprofiler2.xsd | qprofiler2.xsd file ]]
+
+## BAM Mode
+Below is a screan shot of output XML file in a BAM mode
+~~~~~~~~ 
+<qProfiler finishTime="2019-05-22 16:31:47" operatingSystem="Linux" startTime="2019-05-22 12:16:12" user="christiX" validationSchema="qprofiler_2_0.xsd" version="2.0 (b3a23f83)">
+ <bamReport file="/myDir/tumour.normal.2rg.bam" finishTime="2019-05-22 16:31:41"  md5sum="D98A32C19DF282228E7BC61DC8543FEC" startTime="2019-05-22 12:16:13" uuid="babbb684-38bd-43d5-ba24-281b38d5e662">
+   <bamHeader>
+     <headerRecords TAG="HD" description="The header line">...</headerRecords>
+     <headerRecords TAG="SQ" description="Reference sequence dictionary">...</headerRecords>
+   </bamHeader>
+   <bamSummary>
+     <readGroups>
+        <readGroup name="8e523d07-e989-4fdc-900a-d5b9e857bbf7">...</readGroup>
+        <readGroup name="87b8c254-7fa2-43d5-9463-f07c13378502">...</readGroup>
+        <readGroup name="b7e7c4c1-3a2e-46a7-9377-691c016517b6">...</readGroup>
+     </readGroups>
+     <sequenceMetrics name="Overall">...</sequenceMetrics>
+     <sequenceMetrics name="OverallBaseLost">...</sequenceMetrics>
+   </bamSummary>
+   <bamMetrics>
+     <QNAME>...</QNAME>
+     <FLAG>...</FLAG>
+     <RNAME>...</RNAME>
+     <POS>...</POS>
+     <MAPQ>...</MAPQ>
+     <CIGAR>...</CIGAR>
+     <TLEN>...</TLEN>
+     <SEQ>...</SEQ>
+     <QUAL>...</QUAL>
+     <TAG>...</TAG>
+   </bamMetrics>
+  </bamReport>
+</qProfiler>
+~~~~~~~~ 
