@@ -19,7 +19,7 @@
   #Then move into the adamajava folder
   cd adamajava
 
-  #Run gradle to build qmotif and its dependent jar files
+  #Run gradle to build qprofiler2 and its dependent jar files
   ./gradlew :qprofiler2:build
   ```
   This creates the qprofiler2 jar file along with dependent jars in the `qprofiler2/build/flat` folder
