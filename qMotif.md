@@ -38,9 +38,9 @@
 
 ## Running qmotif
 
-* **To run qsv, you need to supply an ini file:**
+* **To run qmotif, you need to supply an ini file:**
   ```
-  java -jar qsv/build/flat/qmotif-1.2.jar \
+  java -jar qmotif/build/flat/qmotif-1.2.jar \
             -n 8 \
             --bam /mydata/bamFile.bam \
             --bai /mydata/bamFile.bam.bai \
