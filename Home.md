@@ -1,1 +1,1 @@
-Documentation for AdamaJava is at [Read the Docs](https://adamajava.readthedocs.io/en/latest/).
+Documentation for AdamaJava is at [Read the Docs](https://adamajava.readthedocs.io/en/latest/) which is generated from the Markdown document tree committed in the source code repo under the `docs/` subdirectory.
